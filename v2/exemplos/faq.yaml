@@ -1,0 +1,33 @@
+# FAQ de exemplo, só para rodar o projeto. O FAQ real, revisado pelo CA, fica fora do repositório.
+# Não use estas respostas como informação oficial.
+#
+# status: rascunho (nunca é respondido) | confirmar (sai com aviso) | revisado (sai literal)
+# origem: oficial (padrão) | ca | comunidade (sai identificada como não oficial)
+# curriculo: todos | 2017 | 2023
+# valido_ate: opcional; depois dessa data a entrada deixa de ser usada
+
+- id: calendario-onde
+  pergunta: Onde vejo o calendário acadêmico?
+  variacoes:
+    - Onde vejo o calendário?
+    - Onde estão as datas do período?
+  resposta: O calendário oficial fica no portal da PRE, https://portal.pre.ufcg.edu.br/calendarios.
+  fontes:
+    - {doc: Portal da PRE, trecho: Calendários}
+  status: revisado
+
+- id: exemplo-com-aviso
+  pergunta: Onde vejo o horário das turmas?
+  resposta: Exemplo de entrada que muda com frequência e por isso sai com aviso.
+  status: confirmar
+
+- id: exemplo-comunidade
+  pergunta: Onde encontro provas antigas?
+  resposta: Exemplo de resposta de colegas, que sempre sai identificada como não oficial.
+  status: confirmar
+  origem: comunidade
+
+- id: exemplo-rascunho
+  pergunta: Como peço trancamento fora do prazo?
+  resposta: Exemplo de rascunho. Esta resposta nunca chega ao aluno.
+  status: rascunho
